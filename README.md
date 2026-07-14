@@ -40,8 +40,10 @@ names: ['car', 'bus', 'truck', 'motorbike']
 
 ### 1. Installation
 Install the necessary processing libraries using pip:
-pip install -r requirements.txt
 
+```bash
+pip install -r requirements.txt
+```
 ### 2. Running in Google Colab (Recommended)
 1. Open a fresh notebook session.
 2. Change your computing backend via: **Runtime** -> **Change runtime type** -> select **T4 GPU**.
