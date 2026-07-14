@@ -40,9 +40,7 @@ names: ['car', 'bus', 'truck', 'motorbike']
 
 ### 1. Installation
 Install the necessary processing libraries using pip:
-```bash
-pip install ultralytics opencv-python torch
-```
+pip install -r requirements.txt
 
 ### 2. Running in Google Colab (Recommended)
 1. Open a fresh notebook session.
