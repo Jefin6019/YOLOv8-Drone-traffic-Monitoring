@@ -1,0 +1,10 @@
+# Core Machine Learning Frameworks
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Object Detection Framework
+ultralytics>=8.0.0
+
+# Image Processing & System Utilities
+opencv-python>=4.7.0
+numpy>=1.23.0
